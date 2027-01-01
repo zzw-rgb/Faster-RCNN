@@ -1,0 +1,5 @@
+ball
+cylinder
+dashboard
+digit
+obstacle
